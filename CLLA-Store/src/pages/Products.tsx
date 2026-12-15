@@ -1,7 +1,7 @@
 const products = [
   { name: "iPhone 16 Pro Max", image: "IPhone 16 Pro MAX.jpg" },
-  { name: "Galaxy S24+", image: "S24 +.jpg" },
-  { name: "Galaxy S25+", image: "S25 +.webp" },
+  { name: "Galaxy S24+", image: "galaxy-s24-plus.jpg" },
+  { name: "Galaxy S25+", image: "galaxy-s25-plus.webp" },
   { name: "iPhone 15", image: "IPhone 15.jpg" },
   { name: "iPhone 15 Pro Max", image: "IPhone 15 Pro MAX.jpg" },
   { name: "iPhone 16", image: "iphone-16-ilustracao.svg", illustration: true },
